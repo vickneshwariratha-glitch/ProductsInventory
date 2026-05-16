@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Inventory Dashboard</title>
+  
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#f4f6f9;
+      display:flex;
+    }
+
+    /* SIDEBAR */
+
+    .sidebar{
+      width:240px;
+      height:100vh;
+      background:#7ac142;
+      color:#fff;
+      padding:20px 15px;
+      position:fixed;
+      left:0;
+      top:0;
+      overflow:auto;
+    }
+
+    .logo{
+      font-size:28px;
+      font-weight:bold;
+      margin-bottom:30px;
+    }
+
+    .logo span{
+      color:#1d3b08;
+    }
+
+    .menu{
+      list-style:none;
+    }
+
+    .menu li{
+      padding:14px 12px;
+      margin-bottom:8px;
+      border-radius:8px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .menu li:hover{
+      background:rgba(255,255,255,0.2);
+    }
+
+    .menu .active{
+      background:#fff;
+      color:#7ac142;
+      font-weight:bold;
+    }
+
+    .billing-box{
+      margin-top:40px;
+      background:#fff;
+      color:#7ac142;
+      padding:20px;
+      border-radius:10px;
+      text-align:center;
+      font-weight:bold;
+    }
+
+    .billing-box p{
+      color:#666;
+      font-size:14px;
+      margin-top:10px;
+    }
+
+    /* MAIN CONTENT */
+
+    .main{
+      margin-left:240px;
+      width:calc(100% - 240px);
+      padding:20px;
+    }
+
+    /* TOPBAR */
+
+    .topbar{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-bottom:20px;
+    }
+
+    .topbar h1{
+      font-size:36px;
+      color:#333;
+    }
+
+    .top-actions{
+      display:flex;
+      gap:10px;
+    }
+
+    .btn{
+      border:none;
+      padding:12px 20px;
+      border-radius:6px;
+      cursor:pointer;
+      font-size:15px;
+      font-weight:bold;
+    }
+
+    .green-btn{
+      background:#7ac142;
+      color:#fff;
+    }
+       .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #374151;
+    }
+
+    .card p {
+      font-size: 28px;
+      font-weight: bold;
+      color: #111827;
+    }
+    </style>
+    </head>
+      <div class="sidebar">
+
+    <div class="logo">
+      Excel <span>Trading</span>
+    </div>
+
+    <ul class="menu">
+      <li class="active">Dashboard</li>
+      <li >Products</li>
+      <!-- <li>Suppliers</li> -->
+      <!-- <li>Invoices</li> -->
+      <!-- <li>Billing</li> -->
+      <!-- <li>Reports</li> -->
+    </ul>
+
+    <div class="billing-box">
+      Billing & Upgrade
+      <p>Renewal Date: 30 Nov 2030</p>
+    </div>
+
+  </div>
+
+  <!-- MAIN CONTENT -->
+
+  <div class="main">
+
+    <!-- TOPBAR -->
+
+    <div class="topbar">
+      <h1>Products Inventory</h1>
+
+      
+    </div>
+
+  <div class="cards">
+
+      <div class="card">
+        <h3>Total Products</h3>
+        <p>120</p>
+      </div>
+
+      <div class="card">
+        <h3>Low Stock</h3>
+        <p>15</p>
+      </div>
+
+      <div class="card">
+        <h3>Out of Stock</h3>
+        <p>5</p>
+      </div>
+
+      <div class="card">
+        <h3>Total Orders</h3>
+        <p>89</p>
+      </div>
+
+    </div>
